@@ -43762,12 +43762,12 @@ A.J2.prototype={
 H(a){var s=null,r=A.aBi(B.a9,s,B.ay,B.n7,B.ay,B.j),q=A.aW6().$0(),p=A.azH().$3$color$fontSize$fontWeight(B.bx,48,B.aH),o=A.azH().$3$color$fontSize$fontWeight(B.bx,36,B.aG),n=A.azH().$3$color$fontSize$fontWeight(B.bx,24,B.aG)
 n=q.anR(A.aHr().$2$color$fontSize(B.bx,16),A.aHr().$2$color$fontSize(B.n3,14),p,o,n)
 n=A.qW(B.AX,s,r,new A.tJ(A.axb(s,s,B.ay,s,s,s,s,s,s,B.j,s,s,B.Fe,s,new A.cH(A.eX(4),B.p),s,s,s,s,s)),B.Dt,n,!0)
-return new A.up($.aKh(),"NaturalBliss",n,!1,s)}}
+return new A.up($.aKh(),"shriJamunaHerbals",n,!1,s)}}
 A.ox.prototype={
 al(){return new A.QB()}}
 A.QB.prototype={
 H(a){var s,r=null,q=A.b3(a,B.aT,t.w).w.a.a>=1024,p=q?r:A.zB(r,r,B.o8,r,r,new A.akj(a),r,r,r),o=t.D
-p=A.awE(A.b([A.zB(r,r,B.G1,r,r,new A.akk(),r,r,r),B.CW,B.zu],o),r,r,!0,!0,B.j,r,1,r,r,0,!1,r,!1,r,r,p,r,!0,r,r,r,r,r,B.VF,r,r,r,1,r,!0)
+p=A.awE(A.b([A.zB(r,r,B.G1,r,r,new A.akk(),r,r,r),B.CW,B.zu],o),r,r,!0,!0,B.j,r,1,r,r,0,!1,r,!1,r,r,p,r,!0,r,r,r,r,r,B.VB,r,r,r,1,r,!0)
 s=q?r:this.a6f()
 o=A.b([],o)
 if(q)o.push(this.a6Q())
@@ -43875,10 +43875,10 @@ A.Xn.prototype={
 H(a){var s=null,r=this.d,q=A.as(B.d.aH(25.5),r.C()>>>16&255,r.C()>>>8&255,r.C()&255),p=A.eX(20)
 return A.cf(s,A.by(this.c,s,s,s,A.cy(s,s,r,s,s,s,s,s,s,s,s,12,s,s,B.aG,s,s,!0,s,s,s,s,s,s,s,s),s,s),B.t,s,s,new A.cl(q,s,s,p,s,s,B.a5),s,s,s,B.F0,s,s,s)}}
 A.tx.prototype={
-H(a){var s,r="NaturalBliss",q=null,p=t.D,o=A.d9(A.b([B.AV,new A.J4(r,B.IZ,new A.a2n(a),q),B.Eu],p),B.a0,B.N,B.cv),n=$.aHO(),m=t.w,l=A.b3(a,B.aT,m).w.a.a<768?16:60,k=$.aHN()
+H(a){var s,r="shriJamunaHerbals",q=null,p=t.D,o=A.d9(A.b([B.AV,new A.J4(r,B.IZ,new A.a2n(a),q),B.Eu],p),B.a0,B.N,B.cv),n=$.aHO(),m=t.w,l=A.b3(a,B.aT,m).w.a.a<768?16:60,k=$.aHN()
 m=A.b3(a,B.aT,m).w.a.a<768?16:60
 s=t.J4
-p=A.b([new A.Cx(o,110,0,!0,!0,!0,0,q),new A.Pp(A.d9(A.b([new A.zv(n,q),B.VW,new A.cg(new A.aA(l,48,l,48),new A.JB(k,"Shop by Category",q),q),A.cf(q,A.d9(A.b([new A.C9("Featured Products","View All \u2192",new A.a2o(a),B.ay,q),B.il,new A.Vm($.aLG,q)],p),B.a0,B.N,B.P),B.t,B.D8,q,q,q,q,q,new A.aA(m,48,m,48),q,q,q),B.Yq,new A.J3(r,"Bringing you the finest Ayurvedic and natural products\nfor holistic wellness since 2010.",A.b([new A.tX("Quick Links",A.b([new A.fV("About Us",q),new A.fV("Products",q),new A.fV("Blog",q),new A.fV("Contact",q)],s)),new A.tX("Customer Care",A.b([new A.fV("Track Order",q),new A.fV("Returns & Refunds",q),new A.fV("Shipping Policy",q),new A.fV("FAQ",q)],s)),new A.tX("Contact",A.b([new A.fV("info@naturalbliss.com",q),new A.fV("+91 98765 43210",q),new A.fV("Mon\u2013Sat: 9am\u20136pm",q)],s))],t._y),q)],p),B.a0,B.N,B.P),q)],p)
+p=A.b([new A.Cx(o,110,0,!0,!0,!0,0,q),new A.Pp(A.d9(A.b([new A.zv(n,q),B.VW,new A.cg(new A.aA(l,48,l,48),new A.JB(k,"Shop by Category",q),q),A.cf(q,A.d9(A.b([new A.C9("Featured Products","View All \u2192",new A.a2o(a),B.ay,q),B.il,new A.Vm($.aLG,q)],p),B.a0,B.N,B.P),B.t,B.D8,q,q,q,q,q,new A.aA(m,48,m,48),q,q,q),B.Yq,new A.J3(r,"Bringing you the finest Ayurvedic and natural products\nfor holistic wellness since 2010.",A.b([new A.tX("Quick Links",A.b([new A.fV("About Us",q),new A.fV("Products",q),new A.fV("Blog",q),new A.fV("Contact",q)],s)),new A.tX("Customer Care",A.b([new A.fV("Track Order",q),new A.fV("Returns & Refunds",q),new A.fV("Shipping Policy",q),new A.fV("FAQ",q)],s)),new A.tX("Contact",A.b([new A.fV("info@shriJamunaHerbals.com",q),new A.fV("+91 98765 43210",q),new A.fV("Mon\u2013Sat: 9am\u20136pm",q)],s))],t._y),q)],p),B.a0,B.N,B.P),q)],p)
 return A.af1(q,new A.Kk(p,B.aM,!1,q,q,B.AS,q,!1,q,0,q,q,q,B.im,B.Y,q,q,B.I,B.au,q),q)}}
 A.a2n.prototype={
 $1(a){return A.a6v(this.a).w_(a,null)},
@@ -89180,7 +89180,7 @@ A.Wt.prototype={}
 A.tQ.prototype={
 H(a){var s=null,r=this.c
 r=r==null?s:"GoException: "+r.a
-return A.ay9(!0,A.fO(A.d9(A.b([B.VH,B.ik,A.by(r==null?"page not found":r,s,s,s,s,s,s),B.ik,new A.E8(new A.a4W(a),B.VD,s)],t.D),B.a0,B.eW,B.P),s,s),B.bk,!0)}}
+return A.ay9(!0,A.fO(A.d9(A.b([B.VH,B.ik,A.by(r==null?"page not found":r,s,s,s,s,s,s),B.ik,new A.E8(new A.a4W(a),B.VE,s)],t.D),B.a0,B.eW,B.P),s,s),B.bk,!0)}}
 A.a4W.prototype={
 $0(){return A.a6v(this.a).w_("/",null)},
 $S:0}
@@ -94498,14 +94498,14 @@ B.e9=new A.jb(3,"trailing")
 B.If=s([B.cE,B.bu,B.cF,B.e9],A.ad("u<jb>"))
 B.VJ=new A.eT("Order ID",null,null,null,null,null,null,null,null)
 B.Eb=new A.mq(B.VJ)
-B.VC=new A.eT("Customer",null,null,null,null,null,null,null,null)
-B.E9=new A.mq(B.VC)
+B.VD=new A.eT("Customer",null,null,null,null,null,null,null,null)
+B.E9=new A.mq(B.VD)
 B.Vz=new A.eT("Product",null,null,null,null,null,null,null,null)
 B.Ec=new A.mq(B.Vz)
-B.VE=new A.eT("Amount",null,null,null,null,null,null,null,null)
-B.Ed=new A.mq(B.VE)
-B.VB=new A.eT("Status",null,null,null,null,null,null,null,null)
-B.Ea=new A.mq(B.VB)
+B.VF=new A.eT("Amount",null,null,null,null,null,null,null,null)
+B.Ed=new A.mq(B.VF)
+B.VC=new A.eT("Status",null,null,null,null,null,null,null,null)
+B.Ea=new A.mq(B.VC)
 B.ow=s([B.Eb,B.E9,B.Ec,B.Ed,B.Ea],A.ad("u<mq>"))
 B.aK=new A.f7(1,"fuchsia")
 B.Ij=s([B.a1,B.aK,B.D,B.aA,B.ak,B.aB],A.ad("u<f7>"))
@@ -96317,10 +96317,10 @@ B.Uq=new A.n(!0,B.l,null,".AppleSystemUIFont",null,null,null,null,null,null,null
 B.Rp=new A.n(!0,B.l,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.f,null,null,null,"blackRedwoodCity labelSmall",null,null,null,null)
 B.Vx=new A.d6(B.Te,B.S9,B.Tf,B.TJ,B.RQ,B.RY,B.Su,B.TD,B.SG,B.U6,B.Ri,B.RC,B.U3,B.Uq,B.Rp)
 B.Vy=new A.eT("Page Not Found",null,null,null,null,null,null,null,null)
-B.Sj=new A.n(!0,B.j,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.VD=new A.eT("Go to home page",null,B.Sj,null,null,null,null,null,null)
 B.SR=new A.n(!0,B.bL,null,null,null,null,null,B.aH,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.VF=new A.eT("NaturalBliss Admin",null,B.SR,null,null,null,null,null,null)
+B.VB=new A.eT("shriJamunaHerbals Admin",null,B.SR,null,null,null,null,null,null)
+B.Sj=new A.n(!0,B.j,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.VE=new A.eT("Go to home page",null,B.Sj,null,null,null,null,null,null)
 B.VG=new A.eT("Subscribe",null,B.A5,null,null,null,null,null,null)
 B.VH=new A.eT("Page Not Found",null,B.is,null,null,null,null,null,null)
 B.VI=new A.eT("Home",null,null,null,null,null,null,null,null)
