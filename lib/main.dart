@@ -15,7 +15,7 @@ class App extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
-      title: 'NaturalBliss',
+      title: 'Shri Jamuna',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.customerTheme(),
       routerConfig: appRouter,

@@ -49,7 +49,7 @@ class _HerbalsProductsPageState extends State<HerbalsProductsPage> {
             toolbarHeight: 0, collapsedHeight: 110, expandedHeight: 0,
             flexibleSpace: Column(mainAxisSize: MainAxisSize.min, children: [
               AnnouncementBar(message: '🌿 Free shipping on orders above ₹500', bgColor: AppColors.herbAnnouncement),
-              AppHeader(logoText: 'Shree Jamuna Herbals', navItems: AppConstants.herbalsNavItems,
+              AppHeader(logoText: 'Shri Jamuna', navItems: AppConstants.herbalsNavItems,
                   primaryColor: AppColors.herbPrimary, onNavTap: (r) => context.go(r)),
               const Divider(height: 1, color: AppColors.herbDivider),
             ]),
@@ -99,7 +99,7 @@ class _HerbalsProductsPageState extends State<HerbalsProductsPage> {
                         ),
                 ),
                 AppFooter(
-                  brandName: 'Shree Jamuna Herbals',
+                  brandName: 'Shri Jamuna',
                   tagline: 'Pure Ayurvedic products for holistic wellness.',
                   bgColor: AppColors.herbFooterBg,
                   sections: [
@@ -111,7 +111,7 @@ class _HerbalsProductsPageState extends State<HerbalsProductsPage> {
                     ]),
                     FooterSection(title: 'Contact', links: [
                       FooterLink(label: 'info@shreejamunherbals.com'),
-                      FooterLink(label: '+91 98765 43210'),
+                      FooterLink(label: '+91 70003 04456'),
                     ]),
                   ],
                 ),

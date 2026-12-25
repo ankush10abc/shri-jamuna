@@ -10,6 +10,7 @@ class AppConstants {
     ('Home', '/shree_jamuna_herbals'),
     ('Products', '/shree_jamuna_herbals/products'),
     ('Categories', '/shree_jamuna_herbals/categories'),
+    ('Blog', '/shree_jamuna_herbals/blog'),
     ('About Us', '/shree_jamuna_herbals/about'),
     ('Contact', '/shree_jamuna_herbals/contact'),
   ];

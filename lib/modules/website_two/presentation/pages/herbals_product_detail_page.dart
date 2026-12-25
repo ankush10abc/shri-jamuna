@@ -54,7 +54,7 @@ class _HerbalsProductDetailPageState extends State<HerbalsProductDetailPage> {
             toolbarHeight: 0, collapsedHeight: 110, expandedHeight: 0,
             flexibleSpace: Column(mainAxisSize: MainAxisSize.min, children: [
               AnnouncementBar(message: '🌿 Free shipping on orders above ₹500', bgColor: AppColors.herbAnnouncement),
-              AppHeader(logoText: 'Shree Jamuna Herbals', navItems: AppConstants.herbalsNavItems,
+              AppHeader(logoText: 'Shri Jamuna', navItems: AppConstants.herbalsNavItems,
                   primaryColor: AppColors.herbPrimary, onNavTap: (r) => context.go(r)),
               const Divider(height: 1, color: AppColors.herbDivider),
             ]),
@@ -114,7 +114,7 @@ class _HerbalsProductDetailPageState extends State<HerbalsProductDetailPage> {
                     ),
                   ),
                 AppFooter(
-                  brandName: 'Shree Jamuna Herbals',
+                  brandName: 'Shri Jamuna',
                   tagline: 'Pure Ayurvedic products for holistic wellness.',
                   bgColor: AppColors.herbFooterBg,
                   sections: [
@@ -122,7 +122,7 @@ class _HerbalsProductDetailPageState extends State<HerbalsProductDetailPage> {
                       FooterLink(label: 'Home', onTap: () => context.go('/shree_jamuna_herbals')),
                       FooterLink(label: 'Products', onTap: () => context.go('/shree_jamuna_herbals/products')),
                     ]),
-                    FooterSection(title: 'Contact', links: [FooterLink(label: '+91 98765 43210')]),
+                    FooterSection(title: 'Contact', links: [FooterLink(label: '+91 70003 04456')]),
                   ],
                 ),
               ],

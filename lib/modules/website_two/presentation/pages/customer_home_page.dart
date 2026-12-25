@@ -35,97 +35,25 @@ class CustomerHomePage extends StatelessWidget {
   ];
 
   static final List<CategoryItem> _categories = [
-    CategoryItem(
-      name: 'Skincare',
-      imageUrl: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400',
-    ),
-    CategoryItem(
-      name: 'Hair Care',
-      imageUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400',
-    ),
-    CategoryItem(
-      name: 'Health Supplements',
-      imageUrl: 'https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=400',
-    ),
-    CategoryItem(
-      name: 'Essential Oils',
-      imageUrl: 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400',
-    ),
-    CategoryItem(
-      name: 'Herbal Teas',
-      imageUrl: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400',
-    ),
-    CategoryItem(
-      name: 'Body Care',
-      imageUrl: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400',
-    ),
-    CategoryItem(
-      name: 'Face Care',
-      imageUrl: 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400',
-    ),
-    CategoryItem(
-      name: 'Wellness',
-      imageUrl: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400',
-    ),
+    CategoryItem(name: 'Skincare', imageUrl: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400'),
+    CategoryItem(name: 'Hair Care', imageUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400'),
+    CategoryItem(name: 'Health Supplements', imageUrl: 'https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=400'),
+    CategoryItem(name: 'Essential Oils', imageUrl: 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400'),
+    CategoryItem(name: 'Herbal Teas', imageUrl: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400'),
+    CategoryItem(name: 'Body Care', imageUrl: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400'),
+    CategoryItem(name: 'Face Care', imageUrl: 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400'),
+    CategoryItem(name: 'Wellness', imageUrl: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400'),
   ];
 
   static final _featuredProducts = [
-    (
-      'Kumkumadi Face Oil',
-      'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400',
-      899.0,
-      1199.0,
-      'Bestseller',
-    ),
-    (
-      'Brahmi Hair Oil',
-      'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400',
-      549.0,
-      699.0,
-      null,
-    ),
-    (
-      'Ashwagandha Capsules',
-      'https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=400',
-      449.0,
-      null,
-      'New',
-    ),
-    (
-      'Rose Water Toner',
-      'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400',
-      299.0,
-      399.0,
-      null,
-    ),
-    (
-      'Tulsi Green Tea',
-      'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400',
-      349.0,
-      null,
-      null,
-    ),
-    (
-      'Neem Face Wash',
-      'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400',
-      249.0,
-      349.0,
-      'Sale',
-    ),
-    (
-      'Triphala Churna',
-      'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400',
-      199.0,
-      null,
-      null,
-    ),
-    (
-      'Lavender Body Lotion',
-      'https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400',
-      399.0,
-      499.0,
-      null,
-    ),
+    ('Kumkumadi Face Oil', 'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400', 899.0, 1199.0, 'Bestseller'),
+    ('Brahmi Hair Oil', 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400', 549.0, 699.0, null),
+    ('Ashwagandha Capsules', 'https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=400', 449.0, null, 'New'),
+    ('Rose Water Toner', 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400', 299.0, 399.0, null),
+    ('Tulsi Green Tea', 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400', 349.0, null, null),
+    ('Neem Face Wash', 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400', 249.0, 349.0, 'Sale'),
+    ('Triphala Churna', 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400', 199.0, null, null),
+    ('Lavender Body Lotion', 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400', 399.0, 499.0, null),
   ];
 
   @override
@@ -133,7 +61,6 @@ class CustomerHomePage extends StatelessWidget {
     return Scaffold(
       body: CustomScrollView(
         slivers: [
-          // Sticky header
           SliverAppBar(
             pinned: true,
             floating: true,
@@ -146,7 +73,7 @@ class CustomerHomePage extends StatelessWidget {
                 const AnnouncementBar(
                     message: '🌿 Free shipping on orders above ₹500 | Use code NATURAL10 for 10% off'),
                 AppHeader(
-                  logoText: 'NaturalBliss',
+                  logoText: 'Shri Jamuna',
                   navItems: AppConstants.herbalsNavItems,
                   onNavTap: (route) => context.go(route),
                 ),
@@ -158,25 +85,22 @@ class CustomerHomePage extends StatelessWidget {
           SliverToBoxAdapter(
             child: Column(
               children: [
-                // Hero Banner
                 HeroBannerSlider(slides: _slides),
-
-                // Trust badges
                 const TrustBadgesBar(),
-
-                // Categories
                 Padding(
                   padding: EdgeInsets.symmetric(
                     horizontal: ResponsiveLayout.isMobile(context) ? 16 : 60,
                     vertical: 48,
                   ),
                   child: CategoryGrid(
-                    categories: _categories,
+                    categories: _categories.map((c) => CategoryItem(
+                      name: c.name,
+                      imageUrl: c.imageUrl,
+                      onTap: () => context.go('/shree_jamuna_herbals/categories'),
+                    )).toList(),
                     sectionTitle: 'Shop by Category',
                   ),
                 ),
-
-                // Featured Products
                 Container(
                   color: const Color(0xFFF9FBF9),
                   padding: EdgeInsets.symmetric(
@@ -195,21 +119,17 @@ class CustomerHomePage extends StatelessWidget {
                     ],
                   ),
                 ),
-
-                // Newsletter section
                 const _NewsletterSection(),
-
-                // Footer
                 AppFooter(
-                  brandName: 'NaturalBliss',
-                  tagline:
-                      'Bringing you the finest Ayurvedic and natural products\nfor holistic wellness since 2010.',
+                  brandName: 'Shri Jamuna',
+                  tagline: 'Bringing you the finest Ayurvedic and natural products\nfor holistic wellness since 2010.',
+                  bgColor: AppColors.herbFooterBg,
                   sections: [
                     FooterSection(title: 'Quick Links', links: [
-                      FooterLink(label: 'About Us'),
-                      FooterLink(label: 'Products'),
-                      FooterLink(label: 'Blog'),
-                      FooterLink(label: 'Contact'),
+                      FooterLink(label: 'About Us', onTap: () => context.go('/shree_jamuna_herbals/about')),
+                      FooterLink(label: 'Products', onTap: () => context.go('/shree_jamuna_herbals/products')),
+                      FooterLink(label: 'Blog', onTap: () => context.go('/shree_jamuna_herbals/blog')),
+                      FooterLink(label: 'Contact', onTap: () => context.go('/shree_jamuna_herbals/contact')),
                     ]),
                     FooterSection(title: 'Customer Care', links: [
                       FooterLink(label: 'Track Order'),
@@ -218,8 +138,8 @@ class CustomerHomePage extends StatelessWidget {
                       FooterLink(label: 'FAQ'),
                     ]),
                     FooterSection(title: 'Contact', links: [
-                      FooterLink(label: 'info@naturalbliss.com'),
-                      FooterLink(label: '+91 98765 43210'),
+                      FooterLink(label: 'info@shrijamuna.com'),
+                      FooterLink(label: '+91 70003 04456'),
                       FooterLink(label: 'Mon–Sat: 9am–6pm'),
                     ]),
                   ],
@@ -273,8 +193,7 @@ class _NewsletterSection extends StatelessWidget {
     final isMobile = ResponsiveLayout.isMobile(context);
     return Container(
       width: double.infinity,
-      padding: EdgeInsets.symmetric(
-          horizontal: isMobile ? 24 : 80, vertical: 56),
+      padding: EdgeInsets.symmetric(horizontal: isMobile ? 24 : 80, vertical: 56),
       decoration: const BoxDecoration(
         gradient: LinearGradient(
           colors: [Color(0xFF1B5E20), Color(0xFF388E3C)],
@@ -287,18 +206,13 @@ class _NewsletterSection extends StatelessWidget {
           Text(
             'Stay Connected with Nature',
             textAlign: TextAlign.center,
-            style: TextStyle(
-              color: Colors.white,
-              fontSize: isMobile ? 22 : 32,
-              fontWeight: FontWeight.w700,
-            ),
+            style: TextStyle(color: Colors.white, fontSize: isMobile ? 22 : 32, fontWeight: FontWeight.w700),
           ),
           const SizedBox(height: 8),
           Text(
             'Subscribe for exclusive offers, wellness tips & new arrivals',
             textAlign: TextAlign.center,
-            style: TextStyle(
-                color: Colors.white.withOpacity(0.8), fontSize: 15),
+            style: TextStyle(color: Colors.white.withValues(alpha: 0.8), fontSize: 15),
           ),
           const SizedBox(height: 28),
           ConstrainedBox(
@@ -311,11 +225,9 @@ class _NewsletterSection extends StatelessWidget {
                       hintText: 'Enter your email',
                       filled: true,
                       fillColor: Colors.white,
-                      contentPadding: const EdgeInsets.symmetric(
-                          horizontal: 16, vertical: 14),
+                      contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
                       border: const OutlineInputBorder(
-                        borderRadius: BorderRadius.horizontal(
-                            left: Radius.circular(4)),
+                        borderRadius: BorderRadius.horizontal(left: Radius.circular(4)),
                         borderSide: BorderSide.none,
                       ),
                     ),
@@ -326,16 +238,13 @@ class _NewsletterSection extends StatelessWidget {
                   style: ElevatedButton.styleFrom(
                     backgroundColor: AppColors.customerAccent,
                     foregroundColor: Colors.white,
-                    padding: const EdgeInsets.symmetric(
-                        horizontal: 20, vertical: 14),
+                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 14),
                     shape: const RoundedRectangleBorder(
-                      borderRadius: BorderRadius.horizontal(
-                          right: Radius.circular(4)),
+                      borderRadius: BorderRadius.horizontal(right: Radius.circular(4)),
                     ),
                     elevation: 0,
                   ),
-                  child: const Text('Subscribe',
-                      style: TextStyle(fontWeight: FontWeight.w600)),
+                  child: const Text('Subscribe', style: TextStyle(fontWeight: FontWeight.w600)),
                 ),
               ],
             ),

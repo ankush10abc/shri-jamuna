@@ -146,7 +146,7 @@ class CustomerHomePage extends StatelessWidget {
                 const AnnouncementBar(
                     message: '🌿 Free shipping on orders above ₹500 | Use code NATURAL10 for 10% off'),
                 AppHeader(
-                  logoText: 'NaturalBliss',
+                  logoText: 'shriJamunaHerbals',
                   navItems: AppConstants.herbalsNavItems,
                   onNavTap: (route) => context.go(route),
                 ),
@@ -201,7 +201,7 @@ class CustomerHomePage extends StatelessWidget {
 
                 // Footer
                 AppFooter(
-                  brandName: 'NaturalBliss',
+                  brandName: 'shriJamunaHerbals',
                   tagline:
                       'Bringing you the finest Ayurvedic and natural products\nfor holistic wellness since 2010.',
                   sections: [
@@ -218,7 +218,7 @@ class CustomerHomePage extends StatelessWidget {
                       FooterLink(label: 'FAQ'),
                     ]),
                     FooterSection(title: 'Contact', links: [
-                      FooterLink(label: 'info@naturalbliss.com'),
+                      FooterLink(label: 'info@shriJamunaHerbals.com'),
                       FooterLink(label: '+91 98765 43210'),
                       FooterLink(label: 'Mon–Sat: 9am–6pm'),
                     ]),

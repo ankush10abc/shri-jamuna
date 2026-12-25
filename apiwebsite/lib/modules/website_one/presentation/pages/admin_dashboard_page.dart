@@ -36,7 +36,7 @@ class _AdminDashboardPageState extends State<AdminDashboardPage> {
                 icon: const Icon(Icons.menu),
                 onPressed: () => Scaffold.of(context).openDrawer(),
               ),
-        title: const Text('NaturalBliss Admin',
+        title: const Text('shriJamunaHerbals Admin',
             style: TextStyle(
                 fontWeight: FontWeight.w700, color: AppColors.adminPrimary)),
         actions: [
