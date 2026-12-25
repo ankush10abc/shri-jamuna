@@ -4,13 +4,17 @@ Golden Rule: One Flutter project, two independent website modules, one shared co
 
 Website Design & Reference Guidelines
 
-Use the following websites as primary design, UI/UX and functionality references:
+Use the following websites as herbals primary design, UI/UX and functionality references:
 
 https://kisalaya.com/
 
 https://www.tulsiamrit.com/
 
 https://amritanaturals.co.in/
+
+Use the following websites as resin(shree_jamuna_resin) primary design, UI/UX and functionality references
+https://www.atul.co.in/polymers/
+and https://www.modychem.com/profile.html
 
 Reference Analysis
 

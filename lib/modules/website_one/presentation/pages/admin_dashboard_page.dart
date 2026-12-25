@@ -14,13 +14,13 @@ class _AdminDashboardPageState extends State<AdminDashboardPage> {
   int _selectedIndex = 0;
 
   static const _navItems = [
-    (Icons.dashboard_outlined, 'Dashboard', '/shree_jamuna_resin'),
-    (Icons.inventory_2_outlined, 'Products', '/shree_jamuna_resin/products'),
-    (Icons.category_outlined, 'Categories', '/shree_jamuna_resin/categories'),
-    (Icons.shopping_cart_outlined, 'Orders', '/shree_jamuna_resin/orders'),
-    (Icons.people_outline, 'Customers', '/shree_jamuna_resin/customers'),
-    (Icons.bar_chart_outlined, 'Analytics', '/shree_jamuna_resin/analytics'),
-    (Icons.settings_outlined, 'Settings', '/shree_jamuna_resin/settings'),
+    (Icons.dashboard_outlined, 'Dashboard', '/shree_jamuna_resin/admin'),
+    (Icons.inventory_2_outlined, 'Products', '/shree_jamuna_resin/admin/products'),
+    (Icons.category_outlined, 'Categories', '/shree_jamuna_resin/admin/categories'),
+    (Icons.shopping_cart_outlined, 'Orders', '/shree_jamuna_resin/admin/orders'),
+    (Icons.people_outline, 'Customers', '/shree_jamuna_resin/admin/customers'),
+    (Icons.bar_chart_outlined, 'Analytics', '/shree_jamuna_resin/admin/analytics'),
+    (Icons.settings_outlined, 'Settings', '/shree_jamuna_resin/admin/settings'),
   ];
 
   @override
@@ -36,7 +36,7 @@ class _AdminDashboardPageState extends State<AdminDashboardPage> {
                 icon: const Icon(Icons.menu),
                 onPressed: () => Scaffold.of(context).openDrawer(),
               ),
-        title: const Text('shriJamunaHerbals Admin',
+        title: const Text('Shree Jamuna Resin Admin',
             style: TextStyle(
                 fontWeight: FontWeight.w700, color: AppColors.adminPrimary)),
         actions: [
