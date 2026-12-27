@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../core/theme/app_colors.dart';
 
-/// Reusable product card — color-configurable for both sites
 class ProductCard extends StatefulWidget {
   final String name;
   final String imageUrl;
@@ -63,11 +62,11 @@ class _ProductCardState extends State<ProductCard> {
                 child: AspectRatio(
                   aspectRatio: 1,
                   child: Stack(
+                    fit: StackFit.expand,
                     children: [
                       Image.network(
                         widget.imageUrl,
                         fit: BoxFit.cover,
-                        width: double.infinity,
                         errorBuilder: (_, __, ___) => Container(
                           color: const Color(0xFFF5F0EB),
                           child: Icon(Icons.eco_outlined, size: 48, color: widget.primaryColor),
@@ -84,26 +83,32 @@ class _ProductCardState extends State<ProductCard> {
                               borderRadius: BorderRadius.circular(4),
                             ),
                             child: Text(widget.badge!,
-                                style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
+                                style: const TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 11,
+                                    fontWeight: FontWeight.w600)),
                           ),
                         ),
-                      Positioned(
-                        bottom: 0, left: 0, right: 0,
-                        child: AnimatedOpacity(
-                          opacity: _hovered ? 1.0 : 0.0,
-                          duration: const Duration(milliseconds: 200),
+                      // Only paint the CTA overlay when hovered — never at opacity 0
+                      if (_hovered)
+                        Positioned(
+                          bottom: 0, left: 0, right: 0,
                           child: GestureDetector(
                             onTap: widget.onAddToCart,
                             child: Container(
                               padding: const EdgeInsets.symmetric(vertical: 10),
                               color: widget.primaryColor.withValues(alpha: 0.92),
-                              child: Text(widget.ctaLabel,
-                                  textAlign: TextAlign.center,
-                                  style: const TextStyle(color: Colors.white, fontSize: 13, fontWeight: FontWeight.w600)),
+                              child: Text(
+                                widget.ctaLabel,
+                                textAlign: TextAlign.center,
+                                style: const TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 13,
+                                    fontWeight: FontWeight.w600),
+                              ),
                             ),
                           ),
                         ),
-                      ),
                     ],
                   ),
                 ),
@@ -113,19 +118,34 @@ class _ProductCardState extends State<ProductCard> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(widget.name,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.herbText)),
+                    Text(
+                      widget.name,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w600,
+                          color: AppColors.herbText),
+                    ),
                     const SizedBox(height: 6),
                     Row(
                       children: [
-                        Text('₹${widget.price.toStringAsFixed(0)}',
-                            style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: widget.primaryColor)),
+                        Text(
+                          '₹${widget.price.toStringAsFixed(0)}',
+                          style: TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w700,
+                              color: widget.primaryColor),
+                        ),
                         if (widget.originalPrice != null) ...[
                           const SizedBox(width: 6),
-                          Text('₹${widget.originalPrice!.toStringAsFixed(0)}',
-                              style: const TextStyle(fontSize: 12, decoration: TextDecoration.lineThrough, color: AppColors.herbTextLight)),
+                          Text(
+                            '₹${widget.originalPrice!.toStringAsFixed(0)}',
+                            style: const TextStyle(
+                                fontSize: 12,
+                                decoration: TextDecoration.lineThrough,
+                                color: AppColors.herbTextLight),
+                          ),
                         ],
                       ],
                     ),

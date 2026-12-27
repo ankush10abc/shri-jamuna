@@ -11,6 +11,7 @@ class ResinData {
     CategoryModel(id: 'phenolic',   name: 'Phenolic Resins',     imageUrl: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600', productCount: 6),
     CategoryModel(id: 'acrylic',    name: 'Acrylic Resins',      imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600', productCount: 8),
     CategoryModel(id: 'polyurethane', name: 'Polyurethane Resins', imageUrl: 'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600', productCount: 5),
+    CategoryModel(id: 'polyamide',    name: 'Polyamide Resins',    imageUrl: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600', productCount: 4),
   ];
 
   static const products = [
@@ -94,6 +95,33 @@ class ResinData {
       description: 'Thermoplastic acrylic resin solution for high-gloss, UV-resistant coatings and inks. Excellent clarity, colour retention and weathering resistance. Suitable for automotive refinish and industrial topcoats.',
       benefits: ['UV resistant', 'High gloss', 'Excellent clarity', 'Colour retention', 'Automotive grade'],
       usage: 'Dilute to application viscosity with ketone/ester solvents. Apply by spray. Force dry at 60°C/30 min.',
+    ),
+    ProductModel(
+      id: 'sjr-pa-01', name: 'SJR Polyamide Resin PA-100', category: 'polyamide',
+      imageUrl: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600',
+      images: ['https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600'],
+      price: 0, badge: 'New', rating: 4.8, reviewCount: 56,
+      description: 'Dimer acid-based polyamide resin for use as epoxy curing agent and in printing inks, adhesives and coatings. Provides excellent flexibility, adhesion and chemical resistance to cured epoxy systems.',
+      benefits: ['Epoxy curing agent', 'Excellent flexibility', 'Superior adhesion', 'Chemical resistance', 'Printing inks & adhesives'],
+      usage: 'Use at 40–60 phr with standard epoxy resins. Mix thoroughly at room temperature. Pot life: 60–90 min at 25°C.',
+    ),
+    ProductModel(
+      id: 'sjr-pa-02', name: 'SJR Polyamide Resin PA-200 (High Amine)', category: 'polyamide',
+      imageUrl: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600',
+      images: ['https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600'],
+      price: 0, badge: 'Popular', rating: 4.7, reviewCount: 43,
+      description: 'High amine value polyamide resin offering faster cure and improved hardness. Ideal for high-build epoxy coatings, floor coatings and marine primers requiring rapid return to service.',
+      benefits: ['High amine value', 'Faster cure speed', 'High-build coatings', 'Marine primers', 'Floor coating grade'],
+      usage: 'Mix ratio: 1:1 by weight with standard liquid epoxy. Pot life: 30–45 min. Overcoat time: 6–8 hrs at 25°C.',
+    ),
+    ProductModel(
+      id: 'sjr-pa-03', name: 'SJR Polyamide Resin PA-300 (Ink Grade)', category: 'polyamide',
+      imageUrl: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600',
+      images: ['https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600'],
+      price: 0, rating: 4.6, reviewCount: 38,
+      description: 'Solvent-soluble polyamide resin specifically formulated for gravure and flexographic printing inks. Provides excellent pigment wetting, gloss, adhesion to films and heat resistance.',
+      benefits: ['Gravure & flexo inks', 'Excellent pigment wetting', 'High gloss', 'Film adhesion', 'Heat resistance'],
+      usage: 'Dissolve in alcohols, esters or aromatic solvents at 40–50% solids. Grind with pigments using standard ink mill.',
     ),
     ProductModel(
       id: 'sjr-pu-01', name: 'SJR Polyurethane Resin PU-100', category: 'polyurethane',
