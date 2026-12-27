@@ -70,6 +70,7 @@ class _ProductCardState extends State<ProductCard> {
                         width: double.infinity,
                         errorBuilder: (_, __, ___) => Container(
                           color: const Color(0xFFF5F0EB),
+                          
                           child: Icon(Icons.eco_outlined, size: 48, color: widget.primaryColor),
                         ),
                       ),

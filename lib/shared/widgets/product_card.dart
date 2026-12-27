@@ -87,11 +87,11 @@ class _ProductCardState extends State<ProductCard> {
                                 style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
                           ),
                         ),
-                      AnimatedOpacity(
-                        opacity: _hovered ? 1.0 : 0.0,
-                        duration: const Duration(milliseconds: 200),
-                        child: Positioned(
-                          bottom: 0, left: 0, right: 0,
+                      Positioned(
+                        bottom: 0, left: 0, right: 0,
+                        child: AnimatedOpacity(
+                          opacity: _hovered ? 1.0 : 0.0,
+                          duration: const Duration(milliseconds: 200),
                           child: GestureDetector(
                             onTap: widget.onAddToCart,
                             child: Container(
