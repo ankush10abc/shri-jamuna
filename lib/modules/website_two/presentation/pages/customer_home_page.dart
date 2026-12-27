@@ -35,25 +35,25 @@ class CustomerHomePage extends StatelessWidget {
   ];
 
   static final List<CategoryItem> _categories = [
-    CategoryItem(name: 'Skincare', imageUrl: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400'),
-    CategoryItem(name: 'Hair Care', imageUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400'),
+    CategoryItem(name: 'Dry Extract Powder', imageUrl: 'https://images.unsplash.com/photo-1615485500704-8e990f9900f7?w=400'),
+    CategoryItem(name: 'Ark (Distillate)',   imageUrl: 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400'),
+    CategoryItem(name: 'Hair Care',          imageUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400'),
+    CategoryItem(name: 'Skin Care',          imageUrl: 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400'),
+    CategoryItem(name: 'Herbal Teas',        imageUrl: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400'),
     CategoryItem(name: 'Health Supplements', imageUrl: 'https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=400'),
-    CategoryItem(name: 'Essential Oils', imageUrl: 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400'),
-    CategoryItem(name: 'Herbal Teas', imageUrl: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400'),
-    CategoryItem(name: 'Body Care', imageUrl: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400'),
-    CategoryItem(name: 'Face Care', imageUrl: 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400'),
-    CategoryItem(name: 'Wellness', imageUrl: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400'),
+    CategoryItem(name: 'Soft Extract',       imageUrl: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400'),
+    CategoryItem(name: 'Wellness',           imageUrl: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400'),
   ];
 
   static final _featuredProducts = [
-    ('Kumkumadi Face Oil', 'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400', 899.0, 1199.0, 'Bestseller'),
-    ('Brahmi Hair Oil', 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400', 549.0, 699.0, null),
-    ('Ashwagandha Capsules', 'https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?w=400', 449.0, null, 'New'),
-    ('Rose Water Toner', 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400', 299.0, 399.0, null),
-    ('Tulsi Green Tea', 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400', 349.0, null, null),
-    ('Neem Face Wash', 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400', 249.0, 349.0, 'Sale'),
-    ('Triphala Churna', 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400', 199.0, null, null),
-    ('Lavender Body Lotion', 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400', 399.0, 499.0, null),
+    ('Ashwagandha Dry Extract', 'https://images.unsplash.com/photo-1611241893603-3c359704e0ee?w=400', 349.0, 449.0, 'Bestseller'),
+    ('Brahmi Dry Extract', 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400', 299.0, 399.0, null),
+    ('Amalaki (Amla) Extract', 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400', 249.0, null, 'New'),
+    ('Turmeric (Haridra) Extract', 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=400', 219.0, null, 'Bestseller'),
+    ('Guduchi (Giloy) Extract', 'https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=400', 279.0, null, null),
+    ('Shatavari Dry Extract', 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400', 319.0, 399.0, 'Popular'),
+    ('Guggul Dry Extract', 'https://images.unsplash.com/photo-1615485500704-8e990f9900f7?w=400', 329.0, 419.0, null),
+    ('SJH Green Tea', 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400', 349.0, null, 'Bestseller'),
   ];
 
   @override
